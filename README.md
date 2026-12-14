@@ -7,6 +7,7 @@ A project to extends Pharo colors's classes with the [Material Design](https://e
   * [Install MaterialColors](#install-materialcolors)
   * [Resources](#resources)
   * [Smalltalk versions compatibility](#smalltalk-versions-compatibility)
+  * [Contributing](#contributing)
   * [Contact](#contact)
 
 # Documentation
@@ -42,7 +43,7 @@ To add MaterialColors to your baseline just add this:
     	with: [ spec repository: 'github://DuneSt/MaterialColors:master/src' ]
 ```
     	
-Note that you can replace the #master by another branch as #development or a tag as #v2.0.0 or #v2.0.? or #v2.x.x .
+Note that you can replace the #master by a tag as #v2.0.1 or a floating tag as #v2.0.? or #v2.x.x . The `master` branch is the latest code, and the floating tags are the safest choice to depend on.
 
 ## Resources
 
@@ -57,9 +58,13 @@ To learn those recommandation please refer to [https://material.io/design/color/
 | 1.0.x       	| Pharo 50, 60, 61          	| None                      	|
 | 1.1.x       	| Pharo 50, 60, 61          	| None                       	|
 | 1.2.x       	| Pharo 50, 60, 61          	| Gemstone 3.4.x (*)        	|
-| 2.x.x       	| Pharo 61, 70, 80, 90, 10        	| None				        	|
+| 2.x.x       	| Pharo 61, 70, 80, 90, 10, 11, 12, 13, 14, 15 	| None				        	|
 
 (*) This version of Gemstone is tested. Older versions might work but we did not tested it.
+
+## Contributing
+
+Contributions are welcome. We work on `master` and release often: create a feature branch from `master` and open a pull request against `master`. The `development` branch is not used anymore. See [CONTRIBUTING.md](CONTRIBUTING.md) for the details.
 
 ## Contact
 
