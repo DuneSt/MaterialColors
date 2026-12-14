@@ -1,19 +1,23 @@
+"
+I test MDLColor, the Material Design colors. I check that its default colors are all defined and that each color has its RGBA value.
+"
 Class {
-	#name : 'MDLColorTests',
+	#name : 'MDLColorTest',
 	#superclass : 'TestCase',
-	#category : 'Material-Design-Tests-Colors',
-	#package : 'Material-Design-Tests-Colors'
+	#category : 'Material-Design-Tests-Colors-Core',
+	#package : 'Material-Design-Tests-Colors',
+	#tag : 'Core'
 }
 
 { #category : 'tests' }
-MDLColorTests >> testAllDefaultExist [
+MDLColorTest >> testAllDefaultExist [
 	| defaultColors |
 	defaultColors := MDLColor allDefaultsColors.
 	self assert: defaultColors size equals: 19
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testAsRGBA [
+MDLColorTest >> testAsRGBA [
 	"The values were found on Material Design standard."
 
 	| rgbaMap |
@@ -42,7 +46,7 @@ MDLColorTests >> testAsRGBA [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testAsString [
+MDLColorTest >> testAsString [
 	"Skip test on Gemstone because it manage the #asString for colors differently."
 	MaterialColorPlatform current isGemstone ifTrue: [ ^ self ].
 	
@@ -52,7 +56,7 @@ MDLColorTests >> testAsString [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testDarkerColors [
+MDLColorTest >> testDarkerColors [
 	MDLColor allDefaultsColors
 		do: [ :aColor | 
 			self assert: aColor darker equals: (MDLColor tint: aColor tint code: '600').
@@ -62,13 +66,13 @@ MDLColorTests >> testDarkerColors [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testIsAccentuated [
+MDLColorTest >> testIsAccentuated [
 	self deny: (MDLColor tint: #orange code: '500') isAccentuated.
 	self assert: (MDLColor tint: #orange code: 'A400' ) isAccentuated
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testLighterColors [
+MDLColorTest >> testLighterColors [
 	MDLColor allDefaultsColors
 		do: [ :aColor | 
 			self assert: aColor lighter equals: (MDLColor tint: aColor tint code: '400').
@@ -79,7 +83,7 @@ MDLColorTests >> testLighterColors [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testStoreOn [
+MDLColorTest >> testStoreOn [
 	self assert: (String streamContents: [ :s | MDLColor yellow storeOn: s ]) equals: '(MDLColor tint: #yellow code: #''500'')'.
 	self assert: (String streamContents: [ :s | MDLColor lightGreen storeOn: s ]) equals: '(MDLColor tint: #light_green code: #''500'')'.
 	self assert: (String streamContents: [ :s | MDLColor blue lighter lighter storeOn: s ]) equals: '(MDLColor tint: #blue code: #''300'')'.
@@ -90,7 +94,7 @@ MDLColorTests >> testStoreOn [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testTint [
+MDLColorTest >> testTint [
 	self assert: (MDLColor tint: #orange) equals: MDLColor orange.
 	"Ensure String and Symbol works"
 	self assert: (MDLColor tint: 'orange') equals: MDLColor orange.
@@ -98,7 +102,7 @@ MDLColorTests >> testTint [
 ]
 
 { #category : 'tests' }
-MDLColorTests >> testTintCode [
+MDLColorTest >> testTintCode [
 	self assert: (MDLColor tint: #orange code: #'800') asRGBA equals: 'rgba(239,108,0,1)'.
 	"Ensure String and Symbol works"
 	self assert: (MDLColor tint: 'orange' code: #'800') asRGBA equals: 'rgba(239,108,0,1)'.

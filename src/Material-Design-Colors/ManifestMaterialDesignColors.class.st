@@ -4,8 +4,9 @@ I store metadata for this package. These meta data are used by other tools such 
 Class {
 	#name : 'ManifestMaterialDesignColors',
 	#superclass : 'PackageManifest',
-	#category : 'Material-Design-Colors',
-	#package : 'Material-Design-Colors'
+	#category : 'Material-Design-Colors-Manifest',
+	#package : 'Material-Design-Colors',
+	#tag : 'Manifest'
 }
 
 { #category : 'meta-data' }

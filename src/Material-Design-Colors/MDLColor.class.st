@@ -11,8 +11,9 @@ Class {
 	#classInstVars : [
 		'colors'
 	],
-	#category : 'Material-Design-Colors',
-	#package : 'Material-Design-Colors'
+	#category : 'Material-Design-Colors-Core',
+	#package : 'Material-Design-Colors',
+	#tag : 'Core'
 }
 
 { #category : 'initialization' }

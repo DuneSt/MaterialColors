@@ -19,8 +19,9 @@ Class {
 	#classVars : [
 		'Current'
 	],
-	#category : 'Material-Design-Colors',
-	#package : 'Material-Design-Colors'
+	#category : 'Material-Design-Colors-Platform',
+	#package : 'Material-Design-Colors',
+	#tag : 'Platform'
 }
 
 { #category : 'accessing' }

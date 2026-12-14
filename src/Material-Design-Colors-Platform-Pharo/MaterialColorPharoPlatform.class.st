@@ -7,8 +7,9 @@ Platform managing the Pharo specific code of MaterialDesignColors.
 Class {
 	#name : 'MaterialColorPharoPlatform',
 	#superclass : 'MaterialColorPlatform',
-	#category : 'Material-Design-Colors-Platform-Pharo',
-	#package : 'Material-Design-Colors-Platform-Pharo'
+	#category : 'Material-Design-Colors-Platform-Pharo-Core',
+	#package : 'Material-Design-Colors-Platform-Pharo',
+	#tag : 'Core'
 }
 
 { #category : 'initialize-release' }
