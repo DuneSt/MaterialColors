@@ -1,1 +1,1 @@
-Package { #name : #'Material-Design-Colors-Platform-Pharo' }
+Package { #name : 'Material-Design-Colors-Platform-Pharo' }

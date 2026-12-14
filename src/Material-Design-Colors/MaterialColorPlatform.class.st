@@ -14,37 +14,38 @@ Examples
 
 "
 Class {
-	#name : #MaterialColorPlatform,
-	#superclass : #Object,
+	#name : 'MaterialColorPlatform',
+	#superclass : 'Object',
 	#classVars : [
 		'Current'
 	],
-	#category : 'Material-Design-Colors'
+	#category : 'Material-Design-Colors',
+	#package : 'Material-Design-Colors'
 }
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 MaterialColorPlatform class >> current [
 	^ Current ifNil: [ self error: 'No platform registered' ]
 ]
 
-{ #category : #initialization }
+{ #category : 'initialization' }
 MaterialColorPlatform class >> register [
 	Current := self new
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 MaterialColorPlatform >> allSelectorsOf: aClass from: aSymbol [
 	"Return the lists of selectors understood by <aClass> and categorized in a protocol named <aSymbol>"
 	
 	^ self subclassResponsibility
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 MaterialColorPlatform >> isGemstone [
 	^ false
 ]
 
-{ #category : #testing }
+{ #category : 'testing' }
 MaterialColorPlatform >> isPharo [
 	^ false
 ]
