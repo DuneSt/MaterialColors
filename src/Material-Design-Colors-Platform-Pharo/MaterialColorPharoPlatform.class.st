@@ -19,11 +19,20 @@ MaterialColorPharoPlatform class >> initialize [
 { #category : 'accessing' }
 MaterialColorPharoPlatform >> allSelectorsOf: aClass from: aSymbol [
 	"Return the lists of selectors understood by <aClass> and categorized in a protocol named <aSymbol>"
-	
-	^ aClass allMethods select: [ :each | each protocol = aSymbol ] thenCollect: #selector
+
+	^ aClass allMethods select: [ :each | (self protocolNameOf: each) = aSymbol ] thenCollect: #selector
 ]
 
 { #category : 'testing' }
 MaterialColorPharoPlatform >> isPharo [
 	^ true
+]
+
+{ #category : 'accessing' }
+MaterialColorPharoPlatform >> protocolNameOf: aMethod [
+	"Answer the protocol of <aMethod> as a Symbol. Pharo 11 and later answer a Protocol, earlier versions a Symbol."
+
+	^ aMethod protocol isSymbol
+		ifTrue: [ aMethod protocol ]
+		ifFalse: [ aMethod protocol name ]
 ]
