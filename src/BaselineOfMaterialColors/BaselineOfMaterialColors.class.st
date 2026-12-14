@@ -3,12 +3,13 @@ I am a baseline of MaterialColors.
 Read more at: https://github.com/DuneSt/MaterialColors
 "
 Class {
-	#name : #BaselineOfMaterialColors,
-	#superclass : #BaselineOf,
-	#category : 'BaselineOfMaterialColors'
+	#name : 'BaselineOfMaterialColors',
+	#superclass : 'BaselineOf',
+	#category : 'BaselineOfMaterialColors',
+	#package : 'BaselineOfMaterialColors'
 }
 
-{ #category : #baseline }
+{ #category : 'baseline' }
 BaselineOfMaterialColors >> baseline: spec [
 	<baseline>
 	spec
@@ -28,7 +29,7 @@ BaselineOfMaterialColors >> baseline: spec [
 	self pharo: spec
 ]
 
-{ #category : #baseline }
+{ #category : 'baseline' }
 BaselineOfMaterialColors >> pharo: spec [
 	spec
 		for: #pharo
@@ -37,7 +38,7 @@ BaselineOfMaterialColors >> pharo: spec [
 				package: 'Material-Design-Colors' with: [ spec includes: 'Material-Design-Colors-Platform-Pharo' ] ]
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 BaselineOfMaterialColors >> projectClass [
 	^ [ self class environment at: #MetacelloCypressBaselineProject ]
 		on: NotFound

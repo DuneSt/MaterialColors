@@ -1,1 +1,1 @@
-Package { #name : #'Material-Design-Tests-Colors' }
+Package { #name : 'Material-Design-Tests-Colors' }

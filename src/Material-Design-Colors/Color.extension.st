@@ -1,6 +1,6 @@
-Extension { #name : #Color }
+Extension { #name : 'Color' }
 
-{ #category : #'*Material-Design-Colors' }
+{ #category : '*Material-Design-Colors' }
 Color >> asRGBA [
 	^ String
 		streamContents: [ :s | 

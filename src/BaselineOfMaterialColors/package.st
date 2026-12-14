@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfMaterialColors }
+Package { #name : 'BaselineOfMaterialColors' }
