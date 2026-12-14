@@ -9,7 +9,7 @@ Class {
 	#package : 'BaselineOfMaterialColors'
 }
 
-{ #category : 'baseline' }
+{ #category : 'baselines' }
 BaselineOfMaterialColors >> baseline: spec [
 	<baseline>
 	spec
@@ -18,13 +18,13 @@ BaselineOfMaterialColors >> baseline: spec [
 			"Packages"
 			spec
 				package: 'Material-Design-Colors';
-				package: 'Material-Design-Tests-Colors' with: [ spec requires: 'Material-Design-Colors' ].
+				package: 'Material-Design-Colors-Tests' with: [ spec requires: 'Material-Design-Colors' ].
 
 			"Groups"
 			spec
 				group: 'Core' with: #('Material-Design-Colors');
 				group: 'all' with: #('default');
-				group: 'Tests' with: #('Material-Design-Tests-Colors') ].
+				group: 'Tests' with: #('Material-Design-Colors-Tests') ].
 
 	self pharo: spec
 ]

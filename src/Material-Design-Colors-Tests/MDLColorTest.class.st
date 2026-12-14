@@ -4,8 +4,8 @@ I test MDLColor, the Material Design colors. I check that its default colors are
 Class {
 	#name : 'MDLColorTest',
 	#superclass : 'TestCase',
-	#category : 'Material-Design-Tests-Colors-Core',
-	#package : 'Material-Design-Tests-Colors',
+	#category : 'Material-Design-Colors-Tests-Core',
+	#package : 'Material-Design-Colors-Tests',
 	#tag : 'Core'
 }
 
